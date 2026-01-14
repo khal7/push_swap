@@ -6,18 +6,19 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/13 15:35:05 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/14 10:56:30 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-/*	
 int main(int ac, char **av)
 {
 	t_list	*head;
+	t_list	*save_head;
 
 	head = stack_a(ac, av);
+	save_head = head;
 	if (!head)
 		return (0);
 	while (head)
@@ -25,8 +26,9 @@ int main(int ac, char **av)
 		printf("%d\n", head->num);
 		head = head->next;
 	}
+	ft_lstclear(&save_head);
 }
-*/
+/*	
 int main(int ac, char **av)
 {
 	char **ar = args(ac, av);
@@ -42,3 +44,4 @@ int main(int ac, char **av)
 	free(f);
 
 }
+*/
