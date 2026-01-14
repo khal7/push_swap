@@ -6,11 +6,11 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 10:29:18 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/12 14:15:23 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/14 09:23:41 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "push_swap.h"
 
 int	ft_atoi(const char *nptr)
 {

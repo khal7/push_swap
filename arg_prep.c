@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:24:01 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/13 08:36:15 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/14 10:18:10 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,12 +26,15 @@ int	check_string_white_spaces(char *str)
 		if (str[i] == 0)
 			return (1);
 	}
+	i = 0;
 	while (str[i])
 	{
 		if (str[i] != ' ' && !(str[i] >= '0' && str[i] <= '9')
 			&& (!(str[i] == '-' && str[i] == '+') && !(str[i + 1] >= '0'
 					&& str[i + 1] <= '9')) || ((str[i] >= '0' && str[i] <= '9')
 				&& (str[i + 1] == '-' || str[i + 1] == '+')))
+			return (1);
+		if ((!(str[i] >= '0' && str[i] <= '9')) && str[i] != ' ' && str[i] != '+' && str[i] != '-')
 			return (1);
 		i++;
 	}
@@ -48,7 +51,10 @@ char	*concat(int ac, char **av)
 	while (i < ac)
 	{
 		if (check_string_white_spaces(av[i]))
-			return (ft_strdup("Error\n"));
+		{
+			write(1, "Error\n", 6);
+			return (NULL);
+		}
 		i++;
 	}
 	i = 1;
@@ -75,6 +81,25 @@ char	**args(int ac, char **av)
 	if (ac <= 1)
 		return (0);
 	line = concat(ac, av);
-	ready_args = ft_split(li , ' ');
-	return (line);
+	ready_args = ft_split(line , ' ');
+	if (!ready_args)
+		return (free(line), NULL);
+
+	return (free(line), ready_args);
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
