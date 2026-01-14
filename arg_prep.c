@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:24:01 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/14 17:11:49 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/14 17:25:51 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,7 +52,6 @@ char	*concat(int ac, char **av)
 	{
 		if (check_string_white_spaces(av[i]))
 		{
-			write(1, "Error\n", 6);
 			return (NULL);
 		}
 		i++;
@@ -78,9 +77,9 @@ char	**args(int ac, char **av)
 	char	**ready_args;
 	char	*line;
 
-	if (ac <= 1)
-		return (0);
 	line = concat(ac, av);
+	if (!line)
+		return (NULL);
 	ready_args = ft_split(line , ' ');
 	if (!ready_args)
 		return (free(line), NULL);
