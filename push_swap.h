@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:14:02 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/14 10:53:36 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/14 17:01:18 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,8 @@ typedef struct s_list
 	int				num;
 	struct s_list	*next;
 }	t_list;
+
+int     check_dup(t_list *head);
 void	ft_lstclear(t_list **lst);
 char	**args(int ac, char **av);
 t_list	*new_node(void);

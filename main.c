@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/14 10:56:30 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/14 17:11:51 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,8 @@ int main(int ac, char **av)
 
 	head = stack_a(ac, av);
 	save_head = head;
-	if (!head)
-		return (0);
+	if (!head || check_dup(head))
+		return (ft_lstclear(&head), 0);
 	while (head)
 	{
 		printf("%d\n", head->num);
