@@ -6,13 +6,13 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/14 17:26:35 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/15 15:54:45 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int main(int ac, char **av)
+int	main(int ac, char **av)
 {
 	t_list	*head;
 	t_list	*save_head;

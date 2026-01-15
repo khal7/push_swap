@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:24:01 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/14 17:25:51 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/15 17:04:28 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,7 @@
 
 int	check_string_white_spaces(char *str)
 {
-	int	i;
-	int	flag;
-
+	int (flag), (i);
 	i = 0;
 	if (!str[0])
 		return (1);
@@ -34,7 +32,8 @@ int	check_string_white_spaces(char *str)
 					&& str[i + 1] <= '9')) || ((str[i] >= '0' && str[i] <= '9')
 				&& (str[i + 1] == '-' || str[i + 1] == '+')))
 			return (1);
-		if ((!(str[i] >= '0' && str[i] <= '9')) && str[i] != ' ' && str[i] != '+' && str[i] != '-')
+		if ((!(str[i] >= '0' && str[i] <= '9')) && str[i] != ' '
+			&& str[i] != '+' && str[i] != '-')
 			return (1);
 		i++;
 	}
@@ -51,9 +50,7 @@ char	*concat(int ac, char **av)
 	while (i < ac)
 	{
 		if (check_string_white_spaces(av[i]))
-		{
 			return (NULL);
-		}
 		i++;
 	}
 	i = 1;
@@ -80,15 +77,8 @@ char	**args(int ac, char **av)
 	line = concat(ac, av);
 	if (!line)
 		return (NULL);
-	ready_args = ft_split(line , ' ');
+	ready_args = ft_split(line, ' ');
 	if (!ready_args)
 		return (free(line), NULL);
-
 	return (free(line), ready_args);
 }
-
-
-
-
-
-

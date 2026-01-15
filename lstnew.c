@@ -6,13 +6,13 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 08:21:46 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/14 10:38:27 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/15 15:54:08 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-t_list *new_node(void)
+t_list	*new_node(void)
 {
 	t_list	*list;
 

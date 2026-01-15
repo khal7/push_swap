@@ -6,18 +6,17 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/15 10:29:18 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/14 09:23:41 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/15 15:56:53 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	ft_atoi(const char *nptr)
+int	ft_atoi(const char *nptr, int *flag)
 {
-	int		i;
-	int		sign;
 	long	res;
 
+	int (i), (sign);
 	i = 0;
 	sign = 1;
 	res = 0;
@@ -32,8 +31,11 @@ int	ft_atoi(const char *nptr)
 	while (ft_isdigit(nptr[i]))
 	{
 		res = res * 10 + (nptr[i] - 48);
-//		if ((sign == 1 && res >= 2147483647) || (sign == -1 && res >= 2147483648))
-//			return (something)
+		if ((sign == 1 && res > 2147483647) || (sign == -1 && res > 2147483648))
+		{
+			*flag = 1;
+			return (0);
+		}
 		i++;
 	}
 	return (res * sign);
