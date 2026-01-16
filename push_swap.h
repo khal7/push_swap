@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:14:02 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 09:13:59 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/16 11:39:26 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,7 @@ int		check_dup(t_list *head);
 void	ft_lstclear(t_list **lst);
 t_list	*new_node(void);
 void	giving_index(t_list *head);
+void	sa(t_list **head);
 char	*ft_strjoin(char const *s1, char const *s2);
 char	*ft_strdup(const char *s);
 t_list	*stack_a(int ac, char **av);
