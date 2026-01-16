@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 09:23:57 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 11:39:00 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/16 15:45:49 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,6 @@ void	sa(t_list **head)
 
 	if (!(*head)->next)
 		return ;
-	
 	tmp = (*head);
 	tmp1 = (*head)->next;
 	*head = tmp1;

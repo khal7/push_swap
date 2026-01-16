@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:14:02 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 11:39:26 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/16 15:56:05 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,5 +38,16 @@ char	*ft_strdup(const char *s);
 t_list	*stack_a(int ac, char **av);
 char	**ft_split(char const *s, char c);
 char	**args(int ac, char **av);
+void	pa(t_list **stack_a, t_list **stack_b);
+void	pb(t_list **stack_b, t_list **stack_a);
+void	ra(t_list **stack_a);
+void	rb(t_list **stack_b);
+void	rra(t_list **stack_a);
+void	rrb(t_list **stack_b);
+void	rr(t_list **stack_a, t_list **stack_b);
+void	rrr(t_list **stack_a, t_list **stack_b);
+void	sa(t_list **head);
+void	sb(t_list **head);
+void	ss(char **stack_a, char **stack_b);
 
 #endif

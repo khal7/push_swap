@@ -6,12 +6,11 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 08:25:48 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 09:09:09 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/16 15:45:26 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
 
 void	giving_index(t_list *head)
 {
