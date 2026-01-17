@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:14:02 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 15:56:05 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/17 09:16:31 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,9 @@ typedef struct s_list
 	int				index;
 	struct s_list	*next;
 }	t_list;
-
+t_list	*ft_lstlast(t_list *lst);
+void	ft_lstadd_front(t_list **lst, t_list *new);
+void	ft_lstadd_back(t_list **lst, t_list *new);
 int		ft_isdigit(int c);
 int		ft_strlen(const char *s);
 int		ft_atoi(const char *nptr, int *flag);
@@ -48,6 +50,6 @@ void	rr(t_list **stack_a, t_list **stack_b);
 void	rrr(t_list **stack_a, t_list **stack_b);
 void	sa(t_list **head);
 void	sb(t_list **head);
-void	ss(char **stack_a, char **stack_b);
+void	ss(t_list **stack_a, t_list **stack_b);
 
 #endif

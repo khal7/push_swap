@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:24:01 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/15 17:04:28 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/17 08:55:18 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	check_string_white_spaces(char *str)
 {
-	int (flag), (i);
+	int (i);
 	i = 0;
 	if (!str[0])
 		return (1);
@@ -27,9 +27,10 @@ int	check_string_white_spaces(char *str)
 	i = 0;
 	while (str[i])
 	{
-		if (str[i] != ' ' && !(str[i] >= '0' && str[i] <= '9')
-			&& (!(str[i] == '-' && str[i] == '+') && !(str[i + 1] >= '0'
-					&& str[i + 1] <= '9')) || ((str[i] >= '0' && str[i] <= '9')
+		if ((str[i] != ' ' && !(str[i] >= '0' && str[i] <= '9')
+				&& (!(str[i] == '-' && str[i] == '+')
+					&& !(str[i + 1] >= '0' && str[i + 1] <= '9')))
+			|| ((str[i] >= '0' && str[i] <= '9')
 				&& (str[i + 1] == '-' || str[i + 1] == '+')))
 			return (1);
 		if ((!(str[i] >= '0' && str[i] <= '9')) && str[i] != ' '

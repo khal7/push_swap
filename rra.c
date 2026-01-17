@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 15:21:25 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 15:47:51 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/17 08:55:56 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@ void	rra(t_list **stack_a)
 	t_list	*tmp;
 	t_list	*sv_head;
 
+	tmp = NULL;
 	if (!*stack_a || !(*stack_a)->next)
 		return ;
 	sv_head = *stack_a;

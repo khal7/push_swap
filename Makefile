@@ -1,0 +1,40 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    Makefile                                           :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: khabouou <marvin@42.fr>                    +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/01/17 08:27:13 by khabouou          #+#    #+#              #
+#    Updated: 2026/01/17 09:02:46 by khabouou         ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
+CC= cc
+FLAGS= -Wall -Werror -Wextra
+NAME = push_swap.a
+SRCS= arg_prep.c ft_lstadd_back_bonus.c ft_split.c indexing.c pb.c rra.c sa.c \
+      check_duplicat.c ft_lstadd_front_bonus.c ft_strdup.c lstnew.c rrb.c sb.c \
+      ft_atoi.c ft_lstclear_bonus.c ft_strjoin.c ra.c rr.c ss.c \
+	ft_isdigit.c ft_lstlast_bonus.c ft_strlen.c pa.c rb.c rrr.c stack_a.c 
+
+
+OBJS= $(SRCS:.c=.o)
+
+all: $(NAME)
+
+$(NAME): $(OBJS)
+	ar rcs $(NAME) $^
+
+%.o: %.c push_swap.h
+	$(CC) $(FLAGS) $< -c
+
+clean:
+	rm -f $(OBJS)
+
+re: fclean all
+
+fclean: clean
+	rm -rf $(NAME) $(OBJS)
+
+.PHONY: all clean re bonus

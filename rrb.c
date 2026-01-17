@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 15:21:25 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 15:44:57 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/17 08:56:40 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,7 @@ void	rrb(t_list **stack_b)
 	t_list	*tmp;
 	t_list	*sv_head;
 
+	tmp = NULL;
 	if (!*stack_b || !(*stack_b)->next)
 		return ;
 	sv_head = *stack_b;

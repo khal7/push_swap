@@ -6,11 +6,11 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 09:21:11 by khabouou          #+#    #+#             */
-/*   Updated: 2025/10/28 08:46:12 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/16 19:59:10 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "push_swap.h"
 
 void	ft_lstadd_front(t_list **lst, t_list *new)
 {

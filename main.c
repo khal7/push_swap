@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 11:44:52 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/17 16:12:42 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,12 +26,12 @@ int	main(int ac, char **av)
 		return (ft_lstclear(&head), 0);
 	}
 	giving_index(head);
-	sa(&head);
+	//sa(&head);
 	save_head = head;
 	while (head)
 	{
-		printf("number: %d  ", head->num);
-		printf("index: %d\n", head->index);
+		printf("number: %d\n", head->num);
+		//printf("index: %d\n", head->index);
 		head = head->next;
 	}
 	ft_lstclear(&save_head);

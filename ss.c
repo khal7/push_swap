@@ -6,13 +6,13 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 14:41:34 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 14:45:25 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/17 08:58:06 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	ss(char **stack_a, char **stack_b)
+void	ss(t_list **stack_a, t_list **stack_b)
 {
 	sa(stack_a);
 	sb(stack_b);
