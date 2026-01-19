@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/19 11:47:42 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/19 16:52:59 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ int	main(int ac, char **av)
 		return (ft_lstclear(&head), 0);
 	}
 	giving_index(head);
-	int	ps = count_moves(head, 1, 5, 6);
+	int	ps = count_moves(head, 0, 1, 2);
 	printf("ps: %d\n", ps);
 	save_head = head;
 	while (head)

@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/17 17:15:52 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/19 11:51:57 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/19 16:47:53 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,9 +53,15 @@ void	cal_cost(int *best_position, int *new_cost, int cost, int start_index)
 
 	if (*new_cost >= cost)
 	{
-	//	if (*new_cost == cost)
-	//		*best_position = start_index - 1;
-//		else
+		if (*new_cost == cost)
+		{
+			if (*best_position < start_index)
+			{
+				printf("YOHO\n");
+				*best_position = *best_position;
+			}
+		}
+		else
 			*best_position = start_index;
 		*new_cost = cost;
 	}
