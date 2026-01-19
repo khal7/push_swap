@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:14:02 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/17 09:16:31 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/18 13:08:05 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,5 +51,6 @@ void	rrr(t_list **stack_a, t_list **stack_b);
 void	sa(t_list **head);
 void	sb(t_list **head);
 void	ss(t_list **stack_a, t_list **stack_b);
+int     count_moves(t_list *head, int start_index, int end_index, int lst_size);
 
 #endif

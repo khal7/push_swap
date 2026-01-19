@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/17 16:12:42 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/19 11:47:42 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,16 +22,17 @@ int	main(int ac, char **av)
 	head = stack_a(ac, av);
 	if (!head || check_dup(head))
 	{
-		write(1, "Error\n", 6);
+		write(2, "Error\n", 6);
 		return (ft_lstclear(&head), 0);
 	}
 	giving_index(head);
-	//sa(&head);
+	int	ps = count_moves(head, 1, 5, 6);
+	printf("ps: %d\n", ps);
 	save_head = head;
 	while (head)
 	{
-		printf("number: %d\n", head->num);
-		//printf("index: %d\n", head->index);
+		printf("number: %d ", head->num);
+		printf("index: %d\n", head->index);
 		head = head->next;
 	}
 	ft_lstclear(&save_head);
