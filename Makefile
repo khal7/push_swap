@@ -6,7 +6,7 @@
 #    By: khabouou <marvin@42.fr>                    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/01/17 08:27:13 by khabouou          #+#    #+#              #
-#    Updated: 2026/01/18 13:08:24 by khabouou         ###   ########.fr        #
+#    Updated: 2026/01/21 14:39:45 by khabouou         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -15,7 +15,7 @@ FLAGS= -Wall -Werror -Wextra
 NAME = push_swap.a
 SRCS= arg_prep.c ft_lstsize_bonus.c ft_lstadd_back_bonus.c ft_split.c indexing.c pb.c rra.c sa.c \
       check_duplicat.c ft_lstadd_front_bonus.c ft_strdup.c lstnew.c rrb.c sb.c \
-      ft_atoi.c ft_lstclear_bonus.c ft_strjoin.c ra.c rr.c ss.c \
+      ft_atoi.c sort_three.c ft_lstclear_bonus.c ft_strjoin.c ra.c rr.c ss.c \
 	ft_isdigit.c ft_lstlast_bonus.c ft_strlen.c pa.c rb.c rrr.c stack_a.c count_moves.c
 
 

@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/17 17:15:52 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/19 16:47:53 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/21 09:50:09 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,10 +56,7 @@ void	cal_cost(int *best_position, int *new_cost, int cost, int start_index)
 		if (*new_cost == cost)
 		{
 			if (*best_position < start_index)
-			{
-				printf("YOHO\n");
 				*best_position = *best_position;
-			}
 		}
 		else
 			*best_position = start_index;
@@ -95,12 +92,12 @@ int	count_moves(t_list *head, int start_index, int end_index, int lst_size)
 		start_index++;
 		i = 0;
 	}
-	if (2 == check_op(save_head, best_position, lst_size))
+/*	if (2 == check_op(save_head, best_position, lst_size))
 		printf("op: ra\n");
 	else if (1 == check_op(save_head, best_position, lst_size))
 		printf("op: rra\n");
 	else
-		printf("op: pa\n");
+		printf("op: pa\n");*/
 
 	return (best_position);
 }

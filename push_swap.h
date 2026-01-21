@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:14:02 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/18 13:08:05 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/21 14:39:57 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,10 @@ typedef struct s_list
 	int				index;
 	struct s_list	*next;
 }	t_list;
+void    sort_three(t_list **head);
+int	check_op(t_list *head, int best_position, int lst_size);
 t_list	*ft_lstlast(t_list *lst);
+int	ft_lstsize(t_list *lst);
 void	ft_lstadd_front(t_list **lst, t_list *new);
 void	ft_lstadd_back(t_list **lst, t_list *new);
 int		ft_isdigit(int c);
