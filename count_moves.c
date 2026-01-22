@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/17 17:15:52 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/21 09:50:09 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/22 17:47:41 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,33 +71,21 @@ int	count_moves(t_list *head, int start_index, int end_index, int lst_size)
 	t_list	*save_head;
 
 	int (cost), (i), (best_position), (new_cost);
-	cost = 0;
 	i = 0;
 	best_position = 0;
 	save_head = head;
 	new_cost = lst_size;
-	while (start_index <= end_index)
+	head = save_head;
+	while (head)
 	{
-		head = save_head;
-		while (i < lst_size)
+		if (head->index >= start_index && head->index <= end_index)
 		{
-			if (start_index != head->index)
-				i++;
-			if (start_index == head->index)
-				break ;
-			head = head->next;
+			cost = 0;
+			cost_calc(&cost, lst_size, i);
+			cal_cost(&best_position, &new_cost, cost, head->index);
 		}
-		cost_calc(&cost, lst_size, i);
-		cal_cost(&best_position, &new_cost, cost, start_index);
-		start_index++;
-		i = 0;
+		head = head->next;
+		i++;
 	}
-/*	if (2 == check_op(save_head, best_position, lst_size))
-		printf("op: ra\n");
-	else if (1 == check_op(save_head, best_position, lst_size))
-		printf("op: rra\n");
-	else
-		printf("op: pa\n");*/
-
 	return (best_position);
 }

@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 15:07:27 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/17 08:23:59 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/22 17:49:43 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,6 @@ void	ra(t_list **stack_a)
 	tmp = *stack_a;
 	*stack_a = (*stack_a)->next;
 	tmp->next = NULL;
+	write(1, "ra\n", 3);
 	ft_lstadd_back(stack_a, tmp);
 }

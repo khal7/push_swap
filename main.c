@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/21 14:43:06 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/22 18:22:48 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,14 +16,14 @@ int chunk_size(t_list *head)
 {
 	int	count;
 
-	count = 0;
-	if (ft_lstsize(head) == 100)
-		count = 20;
-	if (ft_lstsize(head) > 100 && ft_lstsize(head) <= 500)
-		count = 40;
-	if (ft_lstsize(head) < 100)
-		count = ft_lstsize(head);
-	if (ft_lstsize(head) > 500)
+	count = ft_lstsize(head);
+	if (count == 100)
+		count = 25;
+	else if (count > 100 && count <= 500)
+		count = 50;
+	else if (count < 100)
+		count = count;
+	else if (count > 500)
 		count = 60;
 	return (count);
 }
@@ -39,15 +39,21 @@ void	apply_operation(t_list **head, int operation)
 int	still_exit(t_list **head, int start, int end)
 {
 	t_list	*tmp;
+	int	flag;
 
 	tmp = *head;
+	flag = 0;
 	while (tmp)
 	{
 		if (tmp->index >= start && tmp->index <= end)
-			return (1);
+		{
+			flag = 1;
+		}
 		tmp = tmp->next;
 	}
-	return (0);
+	if (flag)
+		return (flag);
+	return (flag);
 }
 
 void	move_to_top(t_list **head, t_list **stack_b)
@@ -55,6 +61,7 @@ void	move_to_top(t_list **head, t_list **stack_b)
 	int	ps;
 	int	op;
 	int	list_size;
+	int	size;
 	int	start;
 	int	end;
 	int	chunk_sz;
@@ -64,11 +71,11 @@ void	move_to_top(t_list **head, t_list **stack_b)
 	end = chunk_sz - 1;
 //	printf("%d\n", chunk_sz);
 	
-	while (still_exit(head, start, end))
+	list_size = ft_lstsize(*head);
+	size = list_size;
+	while (list_size > 0)
 	{
-		list_size = ft_lstsize(*head);
-		if (list_size > 3)
-		{
+	//		printf("list size:   %d\n", list_size);
 			ps = count_moves(*head, start, end, list_size);
 			op = check_op(*head, ps, list_size);
 			while ((*head)->index != ps)
@@ -78,19 +85,16 @@ void	move_to_top(t_list **head, t_list **stack_b)
 				apply_operation(head, op);
 			}
 			pb(stack_b, head);
-			if (!still_exit(head, start, end))
+			list_size = ft_lstsize(*head);
+			if (still_exit(head, start, end) == 0)
 			{
 				start = end + 1;
 				end = start + chunk_sz - 1;
-				if (end > list_size - 1)
-					end = list_size - 1;
+				if (end > size - 1)
+					end = size - 1;
 			}
-		}
-		if (list_size == 3)
-		{
-		//	sort_three(head);
-			break;
-		}
+		//	printf("START: %d\n", start);
+		//	printf("END: %d\n", end);
 	}
 }
 
@@ -110,21 +114,21 @@ int	main(int ac, char **av)
 		return (ft_lstclear(&head), 0);
 	}
 	giving_index(head);
-	//move_to_top(&head, &stack_b);
+	move_to_top(&head, &stack_b);
 //	int	ps = count_moves(head, 0, 5, ft_lstsize(head));
 //	printf("ps: %d\n", ps);
 	save_head = head;
-	sort_three(&head);
-	while (head)
+	//sort_three(&head);
+	/*while (head)
 	{
-		printf("number: %d\n", head->num);
-		//printf("index: %d\n", head->index);
+		printf("number stack_a: %d ", head->num);
+		printf("index: %d\n", head->index);
 		head = head->next;
 	}
-/*	while (stack_b)
+	while (stack_b)
 	{
-		printf("number: %d\n", stack_b->num);
-		//printf("index: %d\n", head->index);
+		printf("number stack_b: %d ", stack_b->num);
+		printf("index: %d\n", stack_b->index);
 		stack_b =stack_b->next;
 	}*/
 	ft_lstclear(&save_head);

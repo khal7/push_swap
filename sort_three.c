@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/21 11:28:50 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/21 15:39:51 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/21 15:48:58 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,6 @@ void	sort_three(t_list **head)
 	{
 		rra(head);
 		sa(head);
-		printf("FUCK\n");
 	}
 	// 2 1 3
 	else if ((*head)->index > (*head)->next->index && (*head)->index < (*head)->next->next->index)

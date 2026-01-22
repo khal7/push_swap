@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 14:46:20 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/21 10:40:04 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/22 17:52:16 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,5 +21,6 @@ void	pb(t_list **stack_b, t_list **stack_a)
 
 	tmp = *stack_a;
 	*stack_a = (*stack_a)->next;
+	write(1, "pb\n", 3);
 	ft_lstadd_front(stack_b, tmp);
 }
