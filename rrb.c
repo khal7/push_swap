@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 15:21:25 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/17 08:56:40 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/23 11:44:17 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,5 +31,6 @@ void	rrb(t_list **stack_b)
 		}
 		sv_head = sv_head->next;
 	}
+	write(1, "rrb\n", 4);
 	ft_lstadd_front(stack_b, tmp);
 }

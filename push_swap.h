@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/11 18:14:02 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/21 14:39:57 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/23 10:10:08 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,6 +24,12 @@ typedef struct s_list
 	int				index;
 	struct s_list	*next;
 }	t_list;
+int     count_move(t_list *stack_b, int lst_size);
+void    apply_operation(t_list **head, int operation);
+void    cost_calc(int *cost, int lst_size, int i);
+int     check_op(t_list *head, int best_position, int lst_size);
+void    cal_cost(int *best_position, int *new_cost, int cost, int start_index);
+void    push_back_to_a(t_list **stack_a, t_list **stack_b);
 void    sort_three(t_list **head);
 int	check_op(t_list *head, int best_position, int lst_size);
 t_list	*ft_lstlast(t_list *lst);

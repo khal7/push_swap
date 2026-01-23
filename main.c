@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/22 18:22:48 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/23 11:40:48 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,17 +18,18 @@ int chunk_size(t_list *head)
 
 	count = ft_lstsize(head);
 	if (count == 100)
-		count = 25;
+		count = 17;
 	else if (count > 100 && count <= 500)
-		count = 50;
+		count = 47;
 	else if (count < 100)
 		count = count;
 	else if (count > 500)
-		count = 60;
+		count = 40;
 	return (count);
 }
 
-void	apply_operation(t_list **head, int operation)
+
+void	apply_operation_on_a(t_list **head, int operation)
 {
 	if (operation == 2)
 		ra(head);
@@ -82,7 +83,7 @@ void	move_to_top(t_list **head, t_list **stack_b)
 			{
 				if (op == 0)
 					break ;
-				apply_operation(head, op);
+				apply_operation_on_a(head, op);
 			}
 			pb(stack_b, head);
 			list_size = ft_lstsize(*head);
@@ -115,21 +116,23 @@ int	main(int ac, char **av)
 	}
 	giving_index(head);
 	move_to_top(&head, &stack_b);
+	//sort_three(&head);
+	push_back_to_a(&head, &stack_b);
 //	int	ps = count_moves(head, 0, 5, ft_lstsize(head));
 //	printf("ps: %d\n", ps);
 	save_head = head;
-	//sort_three(&head);
-	/*while (head)
+	// while (head)
+	// {
+	// 	printf("number stack_a: %d ", head->num);
+	// 	printf("index: %d\n", head->index);
+	// 	head = head->next;
+	// }
+
+	/*while (stack_b)
 	{
-		printf("number stack_a: %d ", head->num);
-		printf("index: %d\n", head->index);
-		head = head->next;
-	}
-	while (stack_b)
-	{
-		printf("number stack_b: %d ", stack_b->num);
-		printf("index: %d\n", stack_b->index);
-		stack_b =stack_b->next;
+	 	printf("number stack_b: %d ", stack_b->num);
+	 	printf("index: %d\n", stack_b->index);
+	 	stack_b =stack_b->next;
 	}*/
 	ft_lstclear(&save_head);
 }
