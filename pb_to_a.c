@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/23 09:11:28 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/24 20:33:30 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/26 13:14:31 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -75,4 +75,5 @@ void	push_back_to_a(t_list **stack_a, t_list **stack_b)
 		pa(stack_a, stack_b);
 		list_size = ft_lstsize(*stack_b);
 	}
+	ft_lstclear(stack_a);
 }

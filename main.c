@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 09:08:55 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/26 11:50:56 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/26 13:13:58 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -110,5 +110,4 @@ int	main(int ac, char **av)
 	}
 	move_to_top(&head, &stack_b);
 	push_back_to_a(&head, &stack_b);
-	ft_lstclear(&head);
 }
