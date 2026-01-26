@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/13 08:18:18 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/15 16:00:53 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/26 10:30:46 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,11 +21,9 @@ void	fr(char **arr)
 	}
 }
 
-t_list	*stack_a(int ac, char **av)
+t_list	*stack_a(int ac, char **av, t_list *head, t_list *save_head)
 {
 	char	**arr;
-	t_list	*head;
-	t_list	*save_head;
 
 	int (i), (flag);
 	i = 0;

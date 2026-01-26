@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/17 17:15:52 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/22 17:47:41 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/24 20:30:56 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,6 @@
 void	cost_calc(int *cost, int lst_size, int i)
 {
 	int (ra), (rra);
-
 	rra = lst_size - i;
 	ra = i;
 	if (i <= lst_size / 2)
@@ -50,7 +49,6 @@ int	check_op(t_list *head, int best_position, int lst_size)
 
 void	cal_cost(int *best_position, int *new_cost, int cost, int start_index)
 {
-
 	if (*new_cost >= cost)
 	{
 		if (*new_cost == cost)

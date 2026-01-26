@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/16 09:23:57 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/16 15:54:48 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/01/25 11:34:35 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,4 +24,5 @@ void	sb(t_list **head)
 	*head = tmp1;
 	tmp->next = tmp1->next;
 	tmp1->next = tmp;
+	write(1, "sb\n", 3);
 }
