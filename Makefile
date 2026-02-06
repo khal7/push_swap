@@ -6,7 +6,7 @@
 #    By: khabouou <marvin@42.fr>                    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/01/17 08:27:13 by khabouou          #+#    #+#              #
-#    Updated: 2026/01/26 11:13:09 by khabouou         ###   ########.fr        #
+#    Updated: 2026/02/05 09:28:27 by khabouou         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -27,7 +27,6 @@ $(NAME): $(OBJS)
 	$(CC) $(FLAGS) $^ -o $(NAME)
 %.o: %.c push_swap.h
 	$(CC) $(FLAGS) $< -c 
-
 clean:
 	rm -f $(OBJS)
 
@@ -37,3 +36,4 @@ fclean: clean
 	rm -rf $(NAME) $(OBJS)
 
 .PHONY: all clean re bonus
+

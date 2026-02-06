@@ -21,6 +21,7 @@ void	giving_index(t_list *head)
 	save_head = head;
 	while (head)
 	{
+		head->index = 0;
 		tmp = head->num;
 		sv_head = save_head;
 		while (sv_head)

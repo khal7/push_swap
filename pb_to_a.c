@@ -6,7 +6,7 @@
 /*   By: khabouou <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/23 09:11:28 by khabouou          #+#    #+#             */
-/*   Updated: 2026/01/26 13:14:31 by khabouou         ###   ########.fr       */
+/*   Updated: 2026/02/06 10:03:02 by khabouou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,19 +31,6 @@ int	count_move(t_list *stack_b, int lst_size)
 	}
 	return (best_position);
 }
-/*
-int find_max_index(t_list *stack)
-{
-    int max = stack->index;
-    while (stack)
-    {
-        if (stack->index > max)
-            max = stack->index;
-        stack = stack->next;
-    }
-    return max;
-}
-*/
 
 void	apply_operation_on_b(t_list **head, int operation)
 {
